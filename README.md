@@ -1,6 +1,7 @@
 <h1 align="center">⚡ Rahul Sen ⚡</h1>
 
 <h3 align="center">
+  Data Talks. I Listen.
 Data Analyst • SQL • Python • Power BI • Excel
 </h3>
 
