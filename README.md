@@ -1,5 +1,5 @@
 <h1 align="center">⚡ Rahul Sen ⚡</h1>
-                      Data Talks. I Listen.
+                    
 
 <h3 align="center">
  
@@ -11,7 +11,7 @@ Data Analyst • SQL • Python • Power BI • Excel
 </p>
 
 ---
-
+ Data Talks. I Listen.
 ## 🚀 Mission Control
 
 📊 Turning raw data into strategic decisions
